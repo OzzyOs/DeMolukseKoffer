@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",
-    "next": "^16",
+    "next": "^16.5.3",
     "react": "^19",
     "react-dom": "^19"
   },
