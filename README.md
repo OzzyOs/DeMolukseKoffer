@@ -19,5 +19,10 @@ Open [http://localhost:3000](http://localhost:3000). The home page is `app/page.
 | `npm run lint`  | Run ESLint                      |
 
 ## Commits 
+
 Every commit that is pushed to this repository should be tracked, meaning that certain issue and changes need to be assigned a logical naming scheme.
-In this case every commit that is pushed will be required to be prefixed with ```DMK-[issue number]``` for easy future references.
+In this case every commit that is pushed will be required to be prefixed with ```DMK-[issue number]: [Description of fixes/features in the commit]``` for easy future references.
+
+## Styling
+
+Voor styling zal er gewerkt worden met TailwindCSS.
