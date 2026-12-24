@@ -49,3 +49,4 @@ next-env.d.ts
 
 # IDEA settings
 .idea/
+/lib/generated/prisma

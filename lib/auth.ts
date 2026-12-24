@@ -1,10 +1,9 @@
 // BetterAuth Configuration File
 import { betterAuth } from "better-auth";
-import { Pool } from "@neondatabase/serverless";
+import { prismaAdapter } from "@better-auth/prisma-adapter";
+import { prisma } from "@/lib/prisma"
 
 export const auth = betterAuth({
-    database: new Pool ({
-        connectionString: process.env.DE_MOLUKSE_KOFFER_DATABASE_URL,
-    }),
-    emailAndPassword: { enabled: true }
+    database: prismaAdapter(prisma, { provider: "postgresql" }),
+    emailAndPassword: { enabled: true } // Email and Password are needed to login {enabled: true}
 })
